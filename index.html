@@ -1,0 +1,85 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Divyakshetra Hariharapura - Download App</title>
+<script>
+const android = "https://play.google.com/store/apps/details?id=com.sreemathhariharapura.templeapp";
+const ios = "https://apps.apple.com/in/app/divyakshetra-hariharapura/id6839950361";
+const ua = navigator.userAgent || "";
+if (/android/i.test(ua)) {
+    window.location.replace(android);
+} else if (/iPhone|iPad|iPod/i.test(ua) ||
+    (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1)) {
+    window.location.replace(ios);
+}
+</script>
+<style>
+body {
+    margin: 0;
+    padding: 24px;
+    background: #fff8e7;
+    color: #800020;
+    font-family: Arial, sans-serif;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+}
+.container {
+    max-width: 450px;
+    width: 100%;
+    padding: 30px;
+    background: white;
+    border: 2px solid #c5a059;
+    border-radius: 20px;
+    box-sizing: border-box;
+}
+h1 {
+    font-size: 25px;
+    line-height: 1.4;
+}
+p {
+    color: #555;
+    line-height: 1.6;
+}
+.button {
+    display: block;
+    background: #800020;
+    color: white;
+    padding: 16px;
+    margin: 15px 0;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.footer {
+    font-size: 12px;
+    color: #777;
+    margin-top: 25px;
+}
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>Divyakshetra Hariharapura</h1>
+    <p>Official Mobile Application</p>
+    <p>Stay connected with the temple, seva opportunities,
+    spiritual programmes and divine updates.</p>
+    <a class="button"
+    href="https://play.google.com/store/apps/details?id=com.sreemathhariharapura.templeapp">
+    Download on Google Play
+    </a>
+    <a class="button"
+    href="https://apps.apple.com/in/app/divyakshetra-hariharapura/id6839950361">
+    Download on the App Store
+    </a>
+    <div class="footer">
+    Official Divyakshetra Hariharapura App
+    </div>
+</div>
+</body>
+</html>
